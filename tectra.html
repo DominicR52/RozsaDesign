@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tectra Suite — Single-Host CAD, Sculpting, Audio & CAM | Rozsa Design</title>
+  <meta name="description" content="Seven disciplines in one calm workspace powered by Rozsette: Draft, Solid & Assemblies, Build, parametric Fluid sculpting, Tune Foley, CAM, and free View." />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/brand/rozsa_portal_dark.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="tectra">
+<div class="ambient-bg" aria-hidden="true">
+  <div class="ambient-orb a"></div>
+  <div class="ambient-orb b"></div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand-link" aria-label="Rozsa Design Home">
+      <img src="assets/brand/rozsa_portal_dark.svg" alt="Rozsa Design" />
+      <span class="brand-text">
+        <span class="brand-rozsa">ROZSA</span>
+        <span class="brand-design">DESIGN</span>
+      </span>
+    </a>
+    <nav class="nav-row" id="mainNav" aria-label="Primary">
+      <a href="index.html" class="">Studio</a>
+      <a href="vessel.html" class="">Vessel</a>
+      <a href="tectra.html" class="active">Tectra</a>
+      <a href="fernhold.html" class="">Fernhold</a>
+      <a href="studio-tech.html" class="">Studio Tech</a>
+      <a href="rzos.html" class="">RZ/OS</a>
+      <a href="portal-demo.html">Portal Preview</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn sm filled" href="index.html#contact">Start a Project</a>
+    </div>
+    <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero-sec">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-brand-badge">
+          <img src="assets/brand/tectra_core.svg" alt="Tectra Core" />
+          <span class="pill blue">Single-Host CAD · Sculpt · Audio · CAM</span>
+        </div>
+        <h1>Seven engineering disciplines inside one calm workspace.</h1>
+        <p class="lead" style="margin-top:1.1rem;">
+          Tectra replaces bloated, disconnected CAD suites with a single lazy-loaded host powered by our native <strong>Rozsette</strong> Rust kernel — uniting 2D drafting, 3D parametric solids &amp; assemblies, rewindable organic sculpting, Foley audio, and CNC toolpaths in one live document.
+        </p>
+        <div class="hero-actions">
+          <a class="btn accent" href="#modules">Explore All 8 Modules</a>
+          <a class="btn" href="docs/pdfs/04_Tectra_Suite_Design_and_Value_Document.pdf" target="_blank">Read Tectra Spec PDF →</a>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <span class="eyebrow" style="display:block;margin-bottom:0.75rem;">Genuine Breakthrough · Solid ⇄ Fluid</span>
+        <h3 style="font-size:1.18rem;">Parametric Solids Unified With Rewindable Sculpting</h3>
+        <p style="font-size:0.88rem;color:var(--ink-dim);margin:0.5rem 0 1rem;">Morph straight from an exact mechanical solid into organic clay brushes without exporting dead triangles. Every stroke stays on your parametric timeline.</p>
+        <div class="grid-2" style="gap:0.7rem;">
+          <div class="card blue" style="padding:0.85rem;"><b style="font-size:0.82rem;color:#fff;">Fixed (mm) vs Proportional (%)</b><p style="font-size:0.78rem;margin-top:0.3rem;">Toggle sculpt features live so grips hold exact depth or scale with the housing.</p></div>
+          <div class="card teal" style="padding:0.85rem;"><b style="font-size:0.82rem;color:#fff;">Protected Mechanical Faces</b><p style="font-size:0.78rem;margin-top:0.3rem;">Lock bolt holes, bearings, and mating flanges untouched while sculpting.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE 8-MODULE EXPLORER -->
+  <section id="modules" class="reveal">
+    <div class="eyebrow">Canonical Suite Lineup</div>
+    <h2>Click any Tectra module to inspect what it does</h2>
+    <div class="mod-tabs" role="tablist">
+      <button class="mod-tab active" data-mod="core" type="button"><img src="assets/brand/tectra_core.svg" alt="Core"/><span>Core</span></button>
+      <button class="mod-tab" data-mod="draft" type="button"><img src="assets/brand/tectra_draft.svg" alt="Draft"/><span>Draft</span></button>
+      <button class="mod-tab" data-mod="solid" type="button"><img src="assets/brand/tectra_solid.svg" alt="Solid"/><span>Solid</span></button>
+      <button class="mod-tab" data-mod="build" type="button"><img src="assets/brand/tectra_build.svg" alt="Build"/><span>Build</span></button>
+      <button class="mod-tab" data-mod="fluid" type="button"><img src="assets/brand/tectra_fluid.svg" alt="Fluid"/><span>Fluid</span></button>
+      <button class="mod-tab" data-mod="tune" type="button"><img src="assets/brand/tectra_tune.svg" alt="Tune"/><span>Tune</span></button>
+      <button class="mod-tab" data-mod="cam" type="button"><img src="assets/brand/tectra_cam.svg" alt="CAM"/><span>CAM</span></button>
+      <button class="mod-tab" data-mod="view" type="button"><img src="assets/brand/tectra_view.svg" alt="View"/><span>View</span></button>
+    </div>
+
+    <div class="mod-detail">
+      <div>
+        <div class="card-head" style="margin-bottom:0.9rem;">
+          <img id="modIcon" src="assets/brand/tectra_core.svg" alt="" style="width:52px;height:52px;" />
+          <div>
+            <h3 id="modTitle" style="font-size:1.35rem;margin:0 0 0.3rem;">Tectra Core</h3>
+            <span id="modPill" class="pill free">Included with Suite</span>
+          </div>
+        </div>
+        <p id="modDesc" style="font-size:0.95rem;color:var(--ink-dim);line-height:1.6;"></p>
+      </div>
+      <div class="card" style="background:rgba(7,9,14,0.55);">
+        <span class="eyebrow" style="margin-bottom:0.4rem;">Key Capabilities</span>
+        <ul id="modList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILE INTERCHANGE & FLEXIBLE TERMS -->
+  <section class="reveal">
+    <div class="grid-2">
+      <div class="card blue">
+        <div>
+          <span class="eyebrow">Workshop File Compatibility</span>
+          <h3>Open Standards + Practical View Support</h3>
+          <ul>
+            <li><strong>Native &amp; Open Standards (Day 1):</strong> Rozsa Native, STEP (.stp/.step), IGES, DXF, SVG, STL, 3MF, OBJ, GLB/GLTF, and PDF.</li>
+            <li><strong>Autodesk Inventor .DWFX:</strong> Open OPC/XML container supported natively for viewing sheets &amp; 3D streams with zero third-party licence fees.</li>
+            <li><strong>SolidWorks .SLDPRT / .SLDASM Viewing:</strong> Planned open extraction of embedded 3D display tessellation meshes for frictionless inspection in Tectra View (full parametric transfer via lossless STEP).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card teal">
+        <div>
+          <span class="eyebrow">Flexible Ownership</span>
+          <h3>Monthly, Yearly or One-Time — Never Locked</h3>
+          <ul>
+            <li><strong>Personal Build &amp; View Stay Free Forever:</strong> Share models with clients and workshops without requiring paid seats.</li>
+            <li><strong>Independent 30-Day No-Card Trials:</strong> Try Solid, Draft, Fluid, Tune, Trades, or CAM on separate clocks.</li>
+            <li><strong>Permanent Access After Paid Months:</strong> Finish a project and keep 100% viewing &amp; export forever — reactivate an affordable single month anytime you want to edit paid features.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <a href="index.html" class="brand-link" style="margin-bottom:0.8rem;">
+        <img src="assets/brand/rozsa_portal_dark.svg" alt="Rozsa Design" style="width:28px;height:28px;" />
+        <span class="brand-text">
+          <span class="brand-rozsa" style="font-size:1.25rem;">ROZSA</span>
+          <span class="brand-design" style="font-size:0.85rem;">DESIGN</span>
+        </span>
+      </a>
+      <p style="max-width:44ch;line-height:1.58;">Industrial design, custom fabrication, and owned local-first software. Practical engineering built around permanent file ownership and zero lock-in.</p>
+    </div>
+    <div>
+      <h4>Public Suite</h4>
+      <ul>
+        <li><a href="vessel.html">Vessel (Free Forever)</a></li>
+        <li><a href="tectra.html">Tectra Suite</a></li>
+        <li><a href="fernhold.html">Fernhold</a></li>
+        <li><a href="portal-demo.html">Rozsa Portal Preview</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Technology &amp; Vision</h4>
+      <ul>
+        <li><a href="studio-tech.html">MetraKiln &amp; Atelier</a></li>
+        <li><a href="studio-tech.html#rozsette">Rozsette Kernel</a></li>
+        <li><a href="rzos.html">RZ/OS (Linux Distro)</a></li>
+        <li><a href="index.html#documents">Brand &amp; Spec PDFs</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Studio Contact</h4>
+      <ul>
+        <li><a href="mailto:info@rozsadesign.com.au">info@rozsadesign.com.au</a></li>
+        <li><a href="index.html#services">Fabrication &amp; CAD Services</a></li>
+        <li><a href="index.html#contact">Enquire / Commission</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="yr"></span> Rozsa Design. All rights reserved.</span>
+    <span>No DRM · Permanent File Access · Built in Australia</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

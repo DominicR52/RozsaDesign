@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="td_proda" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient>
+    <linearGradient id="td_prodb" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#132642" stroke="#60A5FA" stroke-width="2"/>
+  <path d="M11 42 A25 25 0 0 0 53 42" fill="none" stroke="#93C5FD" stroke-width="2" stroke-dasharray="3.4 2.8"/>
+  <rect x="29.6" y="7.5" width="4.8" height="7" rx="1.6" fill="#bae6fd"/>
+  <polygon points="28.5,17 32,20.5 19,53 14.5,51" fill="url(#td_proda)"/>
+  <polygon points="35.5,17 32,20.5 45,53 49.5,51" fill="url(#td_prodb)"/>
+  <circle cx="32" cy="18.5" r="5.8" fill="#132642" stroke="#FFFFFF" stroke-width="2.4"/>
+  <circle cx="32" cy="18.5" r="2.2" fill="#FFFFFF"/>
+  <circle cx="16.8" cy="52" r="2" fill="#FFFFFF"/>
+  <circle cx="47.2" cy="52" r="2" fill="#93C5FD"/>
+</svg>

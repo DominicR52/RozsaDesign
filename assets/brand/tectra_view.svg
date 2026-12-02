@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+      <defs>
+        <radialGradient id="tv_prodg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.54"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+        <linearGradient id="tv_proda" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+        <linearGradient id="tv_prodc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient>
+        <clipPath id="tv_prodcl"><rect x="0" y="0" width="32" height="64"/></clipPath>
+        <clipPath id="tv_prodcr"><rect x="32" y="0" width="32" height="64"/></clipPath>
+      </defs>
+      <rect width="64" height="64" rx="14" fill="#0e2038" stroke="#38bdf8" stroke-width="2"/>
+      <circle cx="32" cy="32" r="24" fill="url(#tv_prodg)"/>
+      <path d="M8 31 L26 15 H31 L22 25.5 Z" fill="url(#tv_proda)"/>
+      <path d="M31 49 H26 L8 33 L22 38.5 Z" fill="url(#tv_prodc)"/>
+      <path d="M33 15 H38 L56 31 L42 25.5 Z" fill="#08162b" fill-opacity="0.65" stroke="#bae6fd" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M56 33 L38 49 H33 L42 38.5 Z" fill="#08162b" fill-opacity="0.65" stroke="#38bdf8" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="38" y1="15" x2="42" y2="25.5" stroke="#7dd3fc" stroke-width="0.7" opacity="0.72"/>
+      <line x1="38" y1="49" x2="42" y2="38.5" stroke="#38bdf8" stroke-width="0.7" opacity="0.72"/>
+      <circle cx="38" cy="15" r="1.25" fill="#ffffff"/>
+      <circle cx="56" cy="31" r="1.25" fill="#e0f2fe"/>
+      <circle cx="56" cy="33" r="1.25" fill="#7dd3fc"/>
+      <circle cx="38" cy="49" r="1.25" fill="#38bdf8"/>
+      <circle cx="32" cy="32" r="9.4" fill="#050e1f"/>
+      <g clip-path="url(#tv_prodcl)">
+        <circle cx="32" cy="32" r="9.4" fill="#061224" stroke="#ffffff" stroke-width="2.3"/>
+        <circle cx="32" cy="32" r="5.5" fill="#38bdf8"/>
+        <circle cx="32" cy="32" r="3.2" fill="#040b18"/>
+        <circle cx="29.6" cy="29.6" r="1.6" fill="#ffffff"/>
+      </g>
+      <g clip-path="url(#tv_prodcr)">
+        <circle cx="32" cy="32" r="9.4" fill="#050e1f" stroke="#7dd3fc" stroke-width="1.8" stroke-dasharray="2.8 2"/>
+        <ellipse cx="32" cy="32" rx="8.8" ry="3.4" fill="none" stroke="#38bdf8" stroke-width="1.05"/>
+        <ellipse cx="32" cy="32" rx="4.2" ry="8.8" fill="none" stroke="#bae6fd" stroke-width="1.05"/>
+        <line x1="32" y1="32" x2="41.2" y2="32" stroke="#ffffff" stroke-width="1.1"/>
+      </g>
+      <line x1="32" y1="21.5" x2="32" y2="42.5" stroke="#ffffff" stroke-width="1.15" opacity="0.9"/>
+    </svg>

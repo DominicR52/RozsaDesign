@@ -1,253 +1,126 @@
-// footer year
-(function(){
-  var yEl=document.getElementById('yr');
-  if(yEl){ yEl.textContent=new Date().getFullYear(); }
-})();
+/* ==========================================================================
+   ROZSA DESIGN — Shared Site Interactions (Zero Errors, Smooth Transitions)
+   ========================================================================== */
+(function () {
+  // 1. Dynamic footer year
+  var yr = document.getElementById("yr");
+  if (yr) yr.textContent = String(new Date().getFullYear());
 
-// splash hide
-(function(){
-  var intro=document.getElementById('intro');
-  setTimeout(function(){
-    if(intro) intro.classList.add('hide');
-    document.body.classList.remove('splash-active');
-  }, 2800 + 300);
-})();
-
-// header shrink
-(function(){
-  var hdr=document.getElementById('hdr');
-  var ADD_AT=40, REM_AT=10;
-  function onScroll(){
-    var y=window.scrollY||document.documentElement.scrollTop;
-    if(y>ADD_AT){hdr.classList.add('is-shrunk');}
-    else if(y<REM_AT){hdr.classList.remove('is-shrunk');}
+  // 2. Calm Intro Splash (Home only, plays once per session — instant on return)
+  var intro = document.getElementById("intro");
+  if (intro) {
+    var skip = sessionStorage.getItem("rozsa_intro_seen") === "1" ||
+               new URLSearchParams(location.search).get("nosplash") === "1";
+    if (skip) {
+      intro.style.display = "none";
+      intro.classList.add("hide");
+    } else {
+      sessionStorage.setItem("rozsa_intro_seen", "1");
+      setTimeout(function () { intro.classList.add("hide"); }, 1150);
+    }
   }
-  onScroll();
-  window.addEventListener('scroll', onScroll, {passive:true});
-})();
 
-// mobile menu toggle
-(function(){
-  var toggle=document.getElementById('menuToggle');
-  var nav=document.getElementById('mainNav');
-  var mobileCta=document.getElementById('mobileCta');
-  if(!toggle || !nav) return;
-  toggle.addEventListener('click', function(){
-    var isOpen=nav.classList.toggle('is-open');
-    toggle.classList.toggle('is-open', isOpen);
-    if(mobileCta){
-      mobileCta.style.display = isOpen ? 'block' : 'none';
-    }
-  });
-  // close when clicking a link (mobile)
-  nav.addEventListener('click', function(e){
-    if(e.target.tagName.toLowerCase()==='a' && nav.classList.contains('is-open')){
-      nav.classList.remove('is-open');
-      toggle.classList.remove('is-open');
-      if(mobileCta) mobileCta.style.display='none';
-    }
-  });
-  // close on resize back to desktop
-  window.addEventListener('resize', function(){
-    if(window.innerWidth>820){
-      nav.classList.remove('is-open');
-      toggle.classList.remove('is-open');
-      if(mobileCta) mobileCta.style.display='none';
-    }
-  });
-})();
-
-// reveal on scroll (with reset)
-(function(){
-  var els=[].slice.call(document.querySelectorAll('.reveal'));
-  if(!('IntersectionObserver' in window)){
-    els.forEach(function(e){e.classList.add('is-visible');});
-    return;
+  // 3. Header scroll elevation
+  var hdr = document.getElementById("siteHeader");
+  if (hdr) {
+    var onScroll = function () {
+      hdr.classList.toggle("is-shrunk", (window.scrollY || 0) > 24);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
   }
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(en.isIntersecting){en.target.classList.add('is-visible');}
-      else{en.target.classList.remove('is-visible');}
+
+  // 4. Mobile menu toggle
+  var toggle = document.getElementById("menuToggle");
+  var nav = document.getElementById("mainNav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      toggle.classList.toggle("is-open", open);
     });
-  }, {threshold:0.2});
-  els.forEach(function(e){io.observe(e);});
-})();
-
-// mailto form
-(function(){
-  var btn=document.getElementById('sendBtn');
-  var clearBtn=document.getElementById('clearFormBtn');
-
-  function enc(s){return encodeURIComponent(s).replace(/%20/g,'+');}
-
-  if(btn){
-    btn.addEventListener('click', function(){
-      var name=document.getElementById('fName').value.trim();
-      var phone=document.getElementById('fPhone').value.trim();
-      var email=document.getElementById('fEmail').value.trim();
-      var msg=document.getElementById('fMsg').value.trim();
-      if(!name || !email || !msg){
-        alert('Fill in Name, Email and Description.');
-        return;
+    nav.addEventListener("click", function (e) {
+      if (e.target.tagName.toLowerCase() === "a") {
+        nav.classList.remove("is-open");
+        toggle.classList.remove("is-open");
       }
-      var subject=enc('New enquiry from ' + name);
-      var body=enc(
-        'Name: ' + name + '\n' +
-        'Phone: ' + (phone || '-') + '\n' +
-        'Email: ' + email + '\n\n' +
-        'Project / Description:\n' + msg + '\n'
-      );
-      window.location.href='mailto:info@rozsadesign.com.au?subject=' + subject + '&body=' + body;
     });
   }
 
-  if(clearBtn){
-    clearBtn.addEventListener('click', function(){
-      ['fName','fPhone','fEmail','fMsg'].forEach(function(id){
-        var el=document.getElementById(id);
-        if(el) el.value='';
-      });
-    });
-  }
-})();
-
-// active nav on scroll
-(function(){
-  var links=[].slice.call(document.querySelectorAll('#mainNav a'));
-  var sections=links.map(function(l){
-    var id=l.getAttribute('data-target');
-    return {id:id, el:document.getElementById(id)};
-  });
-
-  function setActive(id){
-    links.forEach(function(l){
-      if(l.getAttribute('data-target')===id){l.classList.add('active');}
-      else{l.classList.remove('active');}
-    });
-  }
-
-  function onScroll(){
-    var scrollPos=window.scrollY||window.pageYOffset;
-    var winH=window.innerHeight || document.documentElement.clientHeight;
-    var docH=document.documentElement.scrollHeight;
-    var current='top';
-
-    sections.forEach(function(s){
-      if(!s.el) return;
-      var top=s.el.offsetTop - 130;
-      if(scrollPos>=top){current=s.id;}
-    });
-
-    if(scrollPos + winH >= docH - 5){
-      current='contact';
-    }
-
-    setActive(current);
-  }
-
-  window.addEventListener('scroll', onScroll, {passive:true});
-  window.addEventListener('resize', onScroll);
-  onScroll();
-})();
-
-// ========== HERO (full-page) CAROUSEL — fade (default) or slide ==========
-(function(){
-  var carousel = document.getElementById('heroCarousel');
-  if(!carousel) return;
-
-  var isFade = carousel.classList.contains('mode-fade');
-  var isSlide = carousel.classList.contains('mode-slide');
-
-  // If slide mode, ensure a .hero-track wrapper exists
-  var track = null;
-  if(isSlide){
-    track = carousel.querySelector('.hero-track');
-    if(!track){
-      track = document.createElement('div');
-      track.className = 'hero-track';
-      // move all slides into track
-      var existing = [].slice.call(carousel.children);
-      existing.forEach(function(node){
-        if(node.classList && node.classList.contains('hero-slide')){
-          track.appendChild(node);
+  // 5. One-shot smooth scroll reveals (never flicker out!)
+  var reveals = [].slice.call(document.querySelectorAll(".reveal"));
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
         }
       });
-      carousel.appendChild(track);
-    }
+    }, { threshold: 0.02, rootMargin: "0px 0px 40px 0px" });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("is-visible"); });
   }
 
-  var slides = [].slice.call(carousel.querySelectorAll('.hero-slide'));
-  var dotsWrap = document.getElementById('heroCarouselDots');
-  var current = Math.max(0, slides.findIndex(s => s.classList.contains('is-active')));
-  if(current === -1) current = 0;
-
-  // preload backgrounds
-  slides.forEach(function(slide){
-    var plate = slide.querySelector('.hero-media-plate');
-    if(!plate) return;
-    var bg = plate.getAttribute('data-bg');
-    if(bg && /\.(jpg|jpeg|png|webp|avif)$/i.test(bg)){
-      var img = new Image(); img.src = bg;
-      plate.style.backgroundImage = 'url("'+bg+'")';
-    } else {
-      plate.style.backgroundImage =
-        "url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1400\" height=\"420\" viewBox=\"0 0 1400 420\"><defs><linearGradient id=\"hg\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"%23232323\"/><stop offset=\"100%\" stop-color=\"%233d3d3d\"/></linearGradient></defs><rect width=\"1400\" height=\"420\" fill=\"url(%23hg)\"/><rect x=\"90\" y=\"80\" width=\"540\" height=\"250\" rx=\"16\" fill=\"none\" stroke=\"%23ffffff33\" stroke-width=\"3\"/><line x1=\"680\" y1=\"90\" x2=\"1230\" y2=\"90\" stroke=\"%23ffffff22\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"680\" y1=\"130\" x2=\"1180\" y2=\"130\" stroke=\"%23ffffff18\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"680\" y1=\"170\" x2=\"980\" y2=\"170\" stroke=\"%23ffffff18\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110\" y=\"150\" fill=\"%23ffffff\" font-size=\"44\" font-family=\"sans-serif\" font-weight=\"700\">Concept → CAD → Manufacture</text><text x=\"110\" y=\"190\" fill=\"%23ffffffaa\" font-size=\"22\" font-family=\"sans-serif\">Rozsa Design</text></svg>')";
-    }
-  });
-
-  // dots
-  var dots = [];
-  dotsWrap.innerHTML = '';
-  slides.forEach(function(_, idx){
-    var d = document.createElement('button');
-    d.type = 'button';
-    d.className = 'hero-dot' + (idx === current ? ' is-active' : '');
-    d.setAttribute('aria-label', 'Go to hero slide ' + (idx+1));
-    d.addEventListener('click', function(){ goTo(idx, true); });
-    dotsWrap.appendChild(d);
-    dots.push(d);
-  });
-
-  function setActive(i){
-    if(isFade){
-      slides.forEach(function(s, k){
-        s.classList.toggle('is-active', k === i);
+  // 6. Mailto enquiry form (preserves info@rozsadesign.com.au)
+  var sendBtn = document.getElementById("sendBtn");
+  var clearBtn = document.getElementById("clearFormBtn");
+  if (sendBtn) {
+    sendBtn.addEventListener("click", function () {
+      var name = (document.getElementById("fName").value || "").trim();
+      var phone = (document.getElementById("fPhone").value || "").trim();
+      var email = (document.getElementById("fEmail").value || "").trim();
+      var msg = (document.getElementById("fMsg").value || "").trim();
+      if (!name || !email || !msg) {
+        alert("Please fill in your Name, Email, and a brief Description.");
+        return;
+      }
+      var subject = encodeURIComponent("Rozsa Design Enquiry — " + name);
+      var body = encodeURIComponent(
+        "Name: " + name + "\n" +
+        "Phone: " + (phone || "-") + "\n" +
+        "Email: " + email + "\n\n" +
+        "Project / Enquiry:\n" + msg + "\n"
+      );
+      window.location.href = "mailto:info@rozsadesign.com.au?subject=" + subject + "&body=" + body;
+    });
+  }
+  if (clearBtn) {
+    clearBtn.addEventListener("click", function () {
+      ["fName", "fPhone", "fEmail", "fMsg"].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.value = "";
       });
-    } else if(isSlide){
-      // slide track left/right
-      var x = -i * 100;
-      track.style.transform = 'translateX(' + x + '%)';
-      slides.forEach(function(s, k){
-        s.classList.toggle('is-active', k === i);
-      });
-    }
-    dots.forEach(function(d, k){
-      d.classList.toggle('is-active', k === i);
     });
   }
 
-  function goTo(i, userTriggered){
-    current = (i + slides.length) % slides.length;
-    setActive(current);
-    if(userTriggered) restart();
+  // 7. Interactive Tectra 8-Module Explorer (on tectra.html)
+  var modTabs = document.querySelectorAll(".mod-tab");
+  if (modTabs.length) {
+    var DATA = {
+      core:  { name: "Tectra Core",  pill: "Included with Suite", pillCls: "free", ico: "assets/brand/tectra_core.svg",  desc: "One shared document, viewport, and continuous undo stack across every discipline. Lazy-loads only the modules you actually open, and serves as the 'Design' hub right inside Vessel.", bullets: ["Single-host architecture — zero file conversion between modules", "Lightweight memory footprint via lazy module loading", "Seamless live sync back and forth with Vessel Spaces"] },
+      draft: { name: "Tectra Draft", pill: "Flexible Paid · 30-Day Trial", pillCls: "blue", ico: "assets/brand/tectra_draft.svg", desc: "Fast constraint-driven 2D sketching powered directly by our native Rozsette kernel, with clean dimensioned workshop drawings and fabrication exports.", bullets: ["Associative section views, callouts, and title blocks", "Direct DXF, SVG, and print-ready PDF output for laser & punch shops", "One-click promotion of any 2D profile straight into Tectra Solid or CAM"] },
+      solid: { name: "Tectra Solid", pill: "Flexible Paid · 30-Day Trial", pillCls: "blue", ico: "assets/brand/tectra_solid.svg", desc: "Full 3D parametric part modelling, sheet-metal bends, and multi-part Assemblies & Mates built directly inside one unified workspace.", bullets: ["Assemblies & Mates live inside Solid — zero app switching", "Practical CAD ergonomics (e.g. direct full-circle-to-sphere revolves)", "Lossless STEP, IGES, STL, and GLB interchange with full history"] },
+      build: { name: "Tectra Build", pill: "Free Personal · Paid Trades", pillCls: "free", ico: "assets/brand/tectra_build.svg", desc: "Home, shed, deck, and landscape 3D Spaces free forever inside Vessel. Optional Trades Pack adds electrical wire runs, switchboards, plumbing, and BOQ schedules.", bullets: ["Accurate walls, roofs, terrain grading, and live sun-path walkthrough", "Personal home & yard planning stays free forever", "Promote any bracket, gate, or cabinet straight into Solid or CAM"] },
+      fluid: { name: "Tectra Fluid", pill: "Flexible Paid · 30-Day Trial", pillCls: "blue", ico: "assets/brand/tectra_fluid.svg", desc: "Organic clay and surface sculpting built directly onto exact engineering solids — keeping every brush stroke rewindable on the parametric timeline.", bullets: ["Live toggle between Proportional (%) and Fixed (mm) sculpt scaling", "Protected mating-face masks keep bolt seats & bearings untouched", "Zero irreversible export to dead triangle meshes"] },
+      tune:  { name: "Tectra Tune",  pill: "Flexible Paid · 30-Day Trial", pillCls: "blue", ico: "assets/brand/tectra_tune.svg",  desc: "Physical-modelled Foley synthesiser, non-destructive WAV/OGG editor, and real-time room acoustics synced straight to 3D motion.", bullets: ["Synthesise footsteps, metal clangs, cloth, and impacts with zero royalties", "Live acoustic space simulation (cave, outdoor, interior, underwater)", "Direct cue-sheet sync for games, product visuals, and studio work"] },
+      cam:   { name: "Tectra CAM",   pill: "Flexible Paid · 30-Day Trial", pillCls: "blue", ico: "assets/brand/tectra_cam.svg",   desc: "Associative 2.5D/3D CNC milling, laser nesting, sheet unfolding, turret punch, press-brake bends, and 2D photo-to-relief carving.", bullets: ["Edit a hole diameter in Solid and toolpaths update automatically", "Built by a real fabricator for everyday CNC and sheet-metal workshops", "Photo-to-CNC bas-relief heightfield toolpaths for routers & signage"] },
+      view:  { name: "Tectra View",  pill: "Free Forever", pillCls: "free", ico: "assets/brand/tectra_view.svg",  desc: "Fast universal 3D inspector and markup viewer ensuring clients, machinists, and collaborators can always open, measure, and export projects free.", bullets: ["Native Rozsa, STEP, IGES, DXF, STL, 3MF, OBJ, GLB, SVG & PDF", "Open-spec Autodesk .DWFX viewing + planned SolidWorks preview-mesh extraction", "Guarantees permanent access to finished projects even after paid periods end"] }
+    };
+    var selectMod = function (key) {
+      var d = DATA[key]; if (!d) return;
+      modTabs.forEach(function (t) { t.classList.toggle("active", t.dataset.mod === key); });
+      document.getElementById("modIcon").src = d.ico;
+      document.getElementById("modTitle").textContent = d.name;
+      var p = document.getElementById("modPill");
+      p.textContent = d.pill;
+      p.className = "pill " + d.pillCls;
+      document.getElementById("modDesc").textContent = d.desc;
+      document.getElementById("modList").innerHTML = d.bullets.map(function (b) { return "<li>" + b + "</li>"; }).join("");
+    };
+    modTabs.forEach(function (tab) {
+      tab.addEventListener("click", function () { selectMod(tab.dataset.mod); });
+    });
+    selectMod("core");
   }
-
-  function next(){ goTo(current + 1, false); }
-
-  var timer = null;
-  var INTERVAL = 7000;
-  function start(){ timer = setInterval(next, INTERVAL); }
-  function stop(){ if(timer) clearInterval(timer); }
-  function restart(){ stop(); start(); }
-
-  // pause on hover (desktop only heuristic)
-  carousel.addEventListener('mouseenter', stop);
-  carousel.addEventListener('mouseleave', start);
-
-  // init
-  setActive(current);
-  start();
 })();
-
-
-

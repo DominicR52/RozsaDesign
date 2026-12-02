@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="tm_prodg" cx="50%" cy="54%" r="50%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tm_prodm" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#172554"/><stop offset="24%" stop-color="#3b82f6"/><stop offset="48%" stop-color="#ffffff"/><stop offset="75%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#0f1f44"/></linearGradient>
+    <linearGradient id="tm_prodd" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0f1f44"/><stop offset="35%" stop-color="#38bdf8"/><stop offset="56%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#172554"/></linearGradient>
+    <linearGradient id="tm_prodc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1e3a8a"/><stop offset="44%" stop-color="#ffffff"/><stop offset="76%" stop-color="#7dd3fc"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient>
+    <linearGradient id="tm_prodp" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="50%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient>
+    <linearGradient id="tm_prods" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2563eb"/><stop offset="55%" stop-color="#7dd3fc"/><stop offset="100%" stop-color="#1e40af"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#102138" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="32" cy="36" r="24" fill="url(#tm_prodg)"/>
+  <path d="M13,26 H20 V31 H27 V36 H34 C40,36 42,43 49,43 C54,43 56,37 56,37 V51 H13 Z" fill="#16305c" stroke="#60a5fa" stroke-width="0.9" stroke-linejoin="round"/>
+  <polygon points="8,30 13,26 20,26 15,30" fill="#ffffff"/>
+  <polygon points="15,35 20,31 27,31 22,35" fill="#bae6fd"/>
+  <polygon points="22,40 27,36 34,36 29,40" fill="#7dd3fc"/>
+  <path d="M29,40 L34,36 C40,36 42,43 49,43 C54,43 56,37 56,37 L51,41 C51,41 49,47 44,47 C37,47 35,40 29,40 Z" fill="url(#tm_prods)" stroke="#e0f2fe" stroke-width="0.65"/>
+  <path d="M8,30 H15 V35 H22 V40 H29 C35,40 37,47 44,47 C49,47 51,41 51,41 V55 H8 Z" fill="url(#tm_prodp)" stroke="#e0f2fe" stroke-width="0.9" stroke-linejoin="round"/>
+  <polygon points="51,41 56,37 56,51 51,55" fill="#132550"/>
+  <circle cx="36.5" cy="40.5" r="4.8" fill="#38bdf8" fill-opacity="0.5"/>
+  <circle cx="36.5" cy="40.5" r="2.1" fill="#FFFFFF"/>
+  <g transform="translate(36.50,40.50) scale(0.84)">
+    <rect x="-1.6" y="-10.2" width="3.2" height="3.2" fill="url(#tm_prodc)"/>
+    <rect x="-3.1" y="-7.2" width="6.2" height="7.2" rx="0.4" fill="url(#tm_prodc)" stroke="#e0f2fe" stroke-width="0.45"/>
+    <rect x="-0.85" y="-7.0" width="1.7" height="6.8" fill="#0c2042" fill-opacity="0.82"/>
+    <line x1="-3.0" y1="-0.3" x2="3.0" y2="-0.3" stroke="#ffffff" stroke-width="1.05"/>
+    <polygon points="-4.6,-14.8 4.6,-14.8 3.5,-10.2 -3.5,-10.2" fill="url(#tm_prodd)" stroke="#bae6fd" stroke-width="0.45"/>
+    <rect x="-6.4" y="-30.2" width="12.8" height="15.3" rx="1.5" fill="url(#tm_prodm)" stroke="#bae6fd" stroke-width="0.5"/>
+    <rect x="-9.8" y="-26.0" width="19.6" height="7.4" rx="1.5" fill="#17335e" stroke="#7dd3fc" stroke-width="1.15"/>
+    <circle cx="-7.5" cy="-22.3" r="1.1" fill="#e0f2fe"/>
+    <circle cx="7.5" cy="-22.3" r="1.1" fill="#e0f2fe"/>
+    <line x1="-5.3" y1="-25.8" x2="-5.3" y2="-18.8" stroke="#38bdf8" stroke-width="0.9"/>
+    <line x1="5.3" y1="-25.8" x2="5.3" y2="-18.8" stroke="#38bdf8" stroke-width="0.9"/>
+  </g>
+</svg>

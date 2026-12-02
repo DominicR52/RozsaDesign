@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="tb_proda" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient>
+    <linearGradient id="tb_prodb" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#172554"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#132642" stroke="#3B82F6" stroke-width="2"/>
+  <polygon points="17,27 11,33 11,51 17,51" fill="url(#tb_proda)"/>
+  <polygon points="17,27 23,33 23,51 17,51" fill="url(#tb_prodb)"/>
+  <polygon points="47,21 41,27 41,51 47,51" fill="url(#tb_proda)"/>
+  <polygon points="47,21 53,27 53,51 47,51" fill="url(#tb_prodb)"/>
+  <polygon points="32,8 22,19 22,51 32,51" fill="url(#tb_proda)"/>
+  <polygon points="32,8 42,19 42,51 32,51" fill="url(#tb_prodb)"/>
+  <line x1="9" y1="52" x2="55" y2="52" stroke="#93C5FD" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
