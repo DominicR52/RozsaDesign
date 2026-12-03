@@ -380,3 +380,31 @@ h3 { font-size: 1.08rem; font-weight: 700; color: #ffffff; margin-bottom: 0.45re
   .nav-row.is-open { display: flex; }
   .grid-3, .grid-4, .form-row, .footer-grid { grid-template-columns: 1fr; }
 }
+
+
+/* Real Product Screenshot Frames (v2) */
+.screen-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 1.4rem; }
+.screen-gallery.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.screen-frame {
+  background: rgba(13, 18, 28, 0.82);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.screen-frame:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.22); }
+.screen-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.55rem 0.9rem; background: rgba(255,255,255,0.03); border-bottom: 1px solid var(--line);
+  font-size: 0.74rem; color: var(--ink-dim); font-weight: 600;
+}
+.screen-dots { display: flex; gap: 5px; }
+.screen-dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,0.2); display: block; }
+.screen-media { aspect-ratio: 16 / 10; background: #0a0e16; display: flex; align-items: center; justify-content: center; padding: 6px; overflow: hidden; }
+.screen-media.light { background: #f3f5f8; }
+.screen-media img { width: 100%; height: 100%; object-fit: contain; border-radius: 4px; display: block; }
+.screen-cap { padding: 0.75rem 0.95rem; font-size: 0.82rem; color: var(--ink-dim); line-height: 1.48; border-top: 1px solid var(--line); }
+.screen-cap strong { color: #fff; }
+@media (max-width: 900px) { .screen-gallery, .screen-gallery.cols-3 { grid-template-columns: 1fr; } }

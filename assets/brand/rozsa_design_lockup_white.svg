@@ -1,5 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 110">
+  <defs>
+    <linearGradient id="sub_rozsette_w" x1="130" y1="81" x2="188" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="30%" stop-color="#94a3b8"/>
+      <stop offset="55%" stop-color="#334155"/>
+      <stop offset="80%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="sub_tectra_w" x1="198" y1="85" x2="246" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="sub_metrakiln_w" x1="255" y1="85" x2="324" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="44%" stop-color="#2563eb"/>
+      <stop offset="60%" stop-color="#c2652a"/>
+      <stop offset="78%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="sub_vessel_w" x1="334" y1="85" x2="384" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#14857A"/>
+    </linearGradient>
+  </defs>
       <g transform="translate(18,12) scale(1.34)">
       <defs>
         <clipPath id="rd_lk_ws"><rect x="-10" y="-10" width="42" height="90"/></clipPath>
@@ -14,5 +38,5 @@
       <text x="268" y="45" fill="#52525b" font-family="Segoe UI, Inter, sans-serif" font-size="25.5" font-weight="300" letter-spacing="4.5">DESIGN</text>
       <line x1="130" y1="57" x2="442" y2="57" stroke="#e2e8f0" stroke-width="1.2"/>
       <text x="130" y="73" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="7.1" font-weight="700" letter-spacing="1.25">INDUSTRIAL DESIGN · MANUFACTURING · CUSTOM FABRICATION</text>
-      <text x="130" y="88" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="7.1" font-weight="600" letter-spacing="2.6">ROZSETTE · TECTRA · METRAKILN · VESSEL</text>
+      <text x="130" y="88" font-family="Segoe UI, Inter, sans-serif" font-size="7.2" font-weight="700" letter-spacing="2.5"><tspan fill="url(#sub_rozsette_w)">ROZSETTE</tspan><tspan fill="#94a3b8"> · </tspan><tspan fill="url(#sub_tectra_w)">TECTRA</tspan><tspan fill="#94a3b8"> · </tspan><tspan fill="url(#sub_metrakiln_w)">METRAKILN</tspan><tspan fill="#94a3b8"> · </tspan><tspan fill="url(#sub_vessel_w)">VESSEL</tspan></text>
     </svg>
