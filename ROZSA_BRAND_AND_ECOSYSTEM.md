@@ -20,9 +20,10 @@
 ### Brand Voice & Positioning
 - **Tone:** Calm, sophisticated, practical, and grounded (Braun / Linear / Teenage Engineering). Avoid hype, filler, and AI buzzwords — let concrete capability and clean craft speak.
 - **Zero-Hostage Ownership Promise:** No DRM. Every file created across the suite stays openable, measurable, renderable, and exportable to standard formats (`STEP`, `STL`, `DXF`, `GLB`, `PDF`) forever.
-- **Fair, Flexible Access Model:**
-  - **Free Forever:** **Vessel**, personal **Tectra Build** (home, workshop & yard 3D Spaces), and **Tectra View**.
-  - **Independent 30-Day Free Trials + Flexible Choice:** Email-only, zero credit card, one independent 30-day clock per paid Tectra module (`Draft`, `Solid`, `Trades Pack`, `Fluid`, `Tune`, `CAM`). Pay monthly, yearly, or one-time — auto-renewal is strictly optional with zero nagging. Finished projects stay permanently openable and exportable after a paid period ends; reactivate an affordable single month anytime to edit paid features.
+- **Fair, Unified 3-Tier Access Model (Updated 2026-12-04):**
+  - **Tier 1 — Personal (Free Forever · No Sign-In Required):** **Vessel Personal**, **Tectra View**, and Personal/Basic editions of **Solid**, **Draft**, **Build** *(no Trades)*, **Fluid**, and **Tune**, plus **RZ/OS** free everyday Office, PDF & Lite Photo/Vector editors — 100% usable locally without an account.
+  - **Tier 2 — Pro / Full Suite (1 Shared Rozsa Account · 30-Day No-Card Trial):** Unlocks full **Tectra Engineering** (Assemblies & Mates, Sheet Metal Unfold/Refold, Part Families, Tectra Rules, AS 1100/GD&T Drawings, GPU Analysis, **Trades Pack**, **CAM / CNC**, full **Fluid** & **Tune**) + Pro Bluebeam-class PDF & Pro Creative (Photo/Vector/Publisher). Pay monthly, yearly, or one-time — auto-renewal strictly optional; finished projects stay permanently openable and exportable forever.
+  - **Tier 3 — Studio / Business (1 Shared Rozsa Account):** Everything in Pro / Full Suite + **Vessel Business** (Team Roster, Jobs, Quotes, Shared Revision Libraries, Site Field Mode, Client Sign-Off).
   - **Proprietary In-House Studio Stack:** **Both MetraKiln AND Atelier** are owned exclusively in-house by Rozsa Design (hidden from the public Rozsa Portal launcher; showcased on `RozsaDesign.com` for bespoke company model generation & commissions).
 
 ### Complete Ecosystem Map & Live Flows
