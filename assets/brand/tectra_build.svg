@@ -1,15 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="tb_proda" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient>
-    <linearGradient id="tb_prodb" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#172554"/></linearGradient>
+    <linearGradient id="tbuild_bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#162b4d"/>
+      <stop offset="100%" stop-color="#0b172e"/>
+    </linearGradient>
+    <linearGradient id="tbuild_bd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="tbuild_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="tbuild_gl" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="#132642" stroke="#3B82F6" stroke-width="2"/>
-  <polygon points="17,27 11,33 11,51 17,51" fill="url(#tb_proda)"/>
-  <polygon points="17,27 23,33 23,51 17,51" fill="url(#tb_prodb)"/>
-  <polygon points="47,21 41,27 41,51 47,51" fill="url(#tb_proda)"/>
-  <polygon points="47,21 53,27 53,51 47,51" fill="url(#tb_prodb)"/>
-  <polygon points="32,8 22,19 22,51 32,51" fill="url(#tb_proda)"/>
-  <polygon points="32,8 42,19 42,51 32,51" fill="url(#tb_prodb)"/>
-  <line x1="9" y1="52" x2="55" y2="52" stroke="#93C5FD" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#tbuild_bg)" stroke="url(#tbuild_bd)" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="url(#tbuild_gl)"/>
+  <rect x="2.1" y="2.1" width="59.8" height="59.8" rx="12.9" fill="none" stroke="url(#tbuild_rim)" stroke-width="0.85"/>
+  <defs>
+    <linearGradient id="tb_lit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="tb_sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="70%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="tb_fl_lit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="tb_fl_sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="tb_base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <!-- Left peaked tower (exact original coordinates, solid down to base y=51) -->
+  <polygon points="17,27 11,33 11,51 17,51" fill="url(#tb_fl_lit)"/>
+  <polygon points="17,27 23,33 23,51 17,51" fill="url(#tb_fl_sh)"/>
+  <!-- Right peaked tower (exact original coordinates, solid down to base y=51) -->
+  <polygon points="47,21 41,27 41,51 47,51" fill="url(#tb_fl_lit)"/>
+  <polygon points="47,21 53,27 53,51 47,51" fill="url(#tb_fl_sh)"/>
+  <!-- Subtle depth shadow separating center tower from flanking towers -->
+  <polygon points="32,8.5 20.8,20 20.8,51 43.2,51 43.2,20" fill="#081329" fill-opacity="0.42"/>
+  <!-- Center hero peaked tower (exact original coordinates, clean unbroken faces — ZERO random lines!) -->
+  <polygon points="32,8.5 22,19 22,51 32,51" fill="url(#tb_lit)"/>
+  <polygon points="32,8.5 42,19 42,51 32,51" fill="url(#tb_sh)"/>
+  <!-- Subtle machined ridge highlight down exact center spine -->
+  <line x1="32" y1="8.5" x2="32" y2="51" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.7"/>
+  <!-- Grounded dark-blue architectural base plinth (replacing light blue bar) -->
+  <rect x="9" y="50.6" width="46" height="3.4" rx="1.7" fill="url(#tb_base)" stroke="#3b82f6" stroke-width="0.65" stroke-opacity="0.75"/>
 </svg>

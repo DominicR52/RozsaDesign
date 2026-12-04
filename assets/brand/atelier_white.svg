@@ -1,13 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-          <defs><linearGradient id="at_wb" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3b82f6"/><stop offset="50%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e40af"/></linearGradient></defs>
-          <rect width="64" height="64" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2"/>
-          <rect x="20" y="47.5" width="24" height="2.4" rx="1" fill="#cbd5e1"/>
-          <polygon points="32,9 12,54 19.5,54 32,23.5" fill="#0f172a"/>
-          <polygon points="32,9 52,54 44.5,54 32,23.5" fill="#475569"/>
-          <polygon points="9,35.5 55,35.5 50,41.5 14,41.5" fill="url(#at_wb)"/>
-          <polygon points="14,41.5 50,41.5 50,44.8 14,44.8" fill="#172554"/>
-          <polygon points="32,21 38.5,29 32,35.5 25.5,29" fill="#0f172a"/>
-          <polygon points="25.5,29 32,35.5 32,31.2" fill="#60a5fa"/>
-          <polygon points="38.5,29 32,35.5 32,31.2" fill="#2563eb"/>
-        </svg>
+  <defs>
+    <linearGradient id="atw_bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="atw_bd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="atw_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="38%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="atw_gl" cx="50%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#atw_bg)" stroke="url(#atw_bd)" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="url(#atw_gl)"/>
+  <rect x="2.2" y="2.2" width="59.6" height="59.6" rx="12.8" fill="none" stroke="url(#atw_rim)" stroke-width="0.9"/>
+  <defs>
+    <linearGradient id="atw_ll" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="atw_lr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="atw_beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="atw_pl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="atw_pr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <!-- Ground calibration shadow line -->
+  <line x1="14" y1="53.5" x2="50" y2="53.5" stroke="#3b82f6" stroke-width="1.2" stroke-opacity="0.35" stroke-linecap="round"/>
+  <!-- Unified precision architectural A-frame pillars (clean inner portal opening) -->
+  <polygon points="32,9.2 13.0,52.0 20.0,52.0 32,21.5" fill="url(#atw_ll)"/>
+  <polygon points="32,9.2 51.0,52.0 44.0,52.0 32,21.5" fill="url(#atw_lr)"/>
+  <!-- Precision chamfered workbench stage beam seamlessly bridging the A-frame -->
+  <polygon points="10.2,36.2 53.8,36.2 49.8,41.2 14.2,41.2" fill="url(#atw_beam)"/>
+  <polygon points="14.2,41.2 49.8,41.2 48.5,44.0 15.5,44.0" fill="#1e3a8a"/>
+  <!-- Crisp top specular edge on workbench beam -->
+  <line x1="10.6" y1="36.2" x2="53.4" y2="36.2" stroke="#e0f2fe" stroke-width="1.05" stroke-linecap="round"/>
+  <!-- Faceted focal rig-origin diamond prism floating cleanly inside the portal aperture -->
+  <polygon points="32,25.2 27.6,30.7 32,36.0" fill="url(#atw_pl)"/>
+  <polygon points="32,25.2 36.4,30.7 32,36.0" fill="url(#atw_pr)"/>
+  <polygon points="32,25.2 29.8,30.7 32,32.2 34.2,30.7" fill="#e0f2fe" fill-opacity="0.85"/>
+  <polyline points="27.6,30.7 32,25.2 36.4,30.7" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.88" stroke-linejoin="round"/>
+</svg>
