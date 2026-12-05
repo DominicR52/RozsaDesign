@@ -1,84 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="tcore_bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#132342"/>
-      <stop offset="100%" stop-color="#091224"/>
-    </linearGradient>
-    <linearGradient id="tcore_bd" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#60a5fa"/>
-      <stop offset="100%" stop-color="#2563eb"/>
-    </linearGradient>
-    <linearGradient id="tcore_rim" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
-      <stop offset="35%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="tcore_gl" cx="50%" cy="50%" r="52%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#tcore_bg)" stroke="url(#tcore_bd)" stroke-width="1.6"/>
-  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="url(#tcore_gl)"/>
-  <rect x="2.1" y="2.1" width="59.8" height="59.8" rx="12.9" fill="none" stroke="url(#tcore_rim)" stroke-width="0.85"/>
-  <defs>
-    <linearGradient id="tc_ring" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#bae6fd"/>
-      <stop offset="100%" stop-color="#ffffff"/>
-    </linearGradient>
-    <linearGradient id="tc_f1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#e0f2fe"/></linearGradient>
-    <linearGradient id="tc_f2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#a5f3fc"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
-    <linearGradient id="tc_f3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#4338ca"/></linearGradient>
-    <linearGradient id="tc_f4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#312e81"/><stop offset="100%" stop-color="#171540"/></linearGradient>
-    <linearGradient id="tc_f5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient>
-    <linearGradient id="tc_f6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#93c5fd"/><stop offset="100%" stop-color="#3b82f6"/></linearGradient>
-  </defs>
-  <!-- Exact original dual orbits (dashed indigo + solid blue back orbit) -->
-  <ellipse cx="32" cy="32" rx="25.5" ry="13.5" transform="rotate(24 32 32)" fill="none" stroke="#818cf8" stroke-width="1.25" stroke-dasharray="2.4 3.0" stroke-opacity="0.78"/>
-  <ellipse cx="32" cy="32" rx="19.2" ry="7.6" transform="rotate(-28 32 32)" fill="none" stroke="#2563eb" stroke-width="1.85" stroke-opacity="0.88"/>
-  <!-- Crisp radial connection spokes to all 5 satellite cubes -->
-  <line x1="32" y1="32" x2="14.0" y2="19.0" stroke="#67e8f9" stroke-width="1.3" stroke-opacity="0.85" stroke-linecap="round"/>
-  <line x1="32" y1="32" x2="35.0" y2="11.0" stroke="#bae6fd" stroke-width="1.3" stroke-opacity="0.85" stroke-linecap="round"/>
-  <line x1="32" y1="32" x2="53.0" y2="27.0" stroke="#93c5fd" stroke-width="1.3" stroke-opacity="0.85" stroke-linecap="round"/>
-  <line x1="32" y1="32" x2="48.0" y2="46.0" stroke="#818cf8" stroke-width="1.3" stroke-opacity="0.85" stroke-linecap="round"/>
-  <line x1="32" y1="32" x2="19.0" y2="50.0" stroke="#60a5fa" stroke-width="1.3" stroke-opacity="0.85" stroke-linecap="round"/>
-  <!-- Central 6-facet crystalline hexagon (smooth metallic gradients + exact shared vertices) -->
-  <polygon points="32.00,32.00 21.95,26.20 32.00,20.40" fill="url(#tc_f1)"/>
-  <polygon points="32.00,32.00 32.00,20.40 42.05,26.20" fill="url(#tc_f2)"/>
-  <polygon points="32.00,32.00 42.05,26.20 42.05,37.80" fill="url(#tc_f3)"/>
-  <polygon points="32.00,32.00 42.05,37.80 32.00,43.60" fill="url(#tc_f4)"/>
-  <polygon points="32.00,32.00 32.00,43.60 21.95,37.80" fill="url(#tc_f5)"/>
-  <polygon points="32.00,32.00 21.95,37.80 21.95,26.20" fill="url(#tc_f6)"/>
-  <!-- Crisp machined crystal facet ridges -->
-  <polygon points="32.00,20.40 42.05,26.20 42.05,37.80 32.00,43.60 21.95,37.80 21.95,26.20" fill="none" stroke="#e0f2fe" stroke-width="0.8" stroke-opacity="0.7" stroke-linejoin="round"/>
-  <line x1="32.00" y1="20.40" x2="32.00" y2="43.60" stroke="#ffffff" stroke-width="0.55" stroke-opacity="0.5"/>
-  <line x1="21.95" y1="26.20" x2="42.05" y2="37.80" stroke="#ffffff" stroke-width="0.55" stroke-opacity="0.45"/>
-  <line x1="42.05" y1="26.20" x2="21.95" y2="37.80" stroke="#ffffff" stroke-width="0.55" stroke-opacity="0.45"/>
-  <!-- All 5 original orbiting satellite isometric cubes -->
-  <polygon points="14.00,14.70 17.72,16.85 14.00,19.00 10.28,16.85" fill="#ffffff"/>
-  <polygon points="10.28,16.85 14.00,19.00 14.00,23.30 10.28,21.15" fill="#67e8f9"/>
-  <polygon points="14.00,19.00 17.72,16.85 17.72,21.15 14.00,23.30" fill="#0891b2"/>
-  <polyline points="10.28,16.85 14.00,19.00 17.72,16.85" fill="none" stroke="#ffffff" stroke-width="0.45" stroke-opacity="0.75" stroke-linejoin="round"/>
-  <polygon points="35.00,7.40 38.12,9.20 35.00,11.00 31.88,9.20" fill="#ffffff"/>
-  <polygon points="31.88,9.20 35.00,11.00 35.00,14.60 31.88,12.80" fill="#bae6fd"/>
-  <polygon points="35.00,11.00 38.12,9.20 38.12,12.80 35.00,14.60" fill="#2563eb"/>
-  <polyline points="31.88,9.20 35.00,11.00 38.12,9.20" fill="none" stroke="#ffffff" stroke-width="0.45" stroke-opacity="0.75" stroke-linejoin="round"/>
-  <polygon points="53.00,23.00 56.46,25.00 53.00,27.00 49.54,25.00" fill="#e0f2fe"/>
-  <polygon points="49.54,25.00 53.00,27.00 53.00,31.00 49.54,29.00" fill="#60a5fa"/>
-  <polygon points="53.00,27.00 56.46,25.00 56.46,29.00 53.00,31.00" fill="#1d4ed8"/>
-  <polyline points="49.54,25.00 53.00,27.00 56.46,25.00" fill="none" stroke="#ffffff" stroke-width="0.45" stroke-opacity="0.75" stroke-linejoin="round"/>
-  <polygon points="48.00,41.80 51.64,43.90 48.00,46.00 44.36,43.90" fill="#e0e7ff"/>
-  <polygon points="44.36,43.90 48.00,46.00 48.00,50.20 44.36,48.10" fill="#818cf8"/>
-  <polygon points="48.00,46.00 51.64,43.90 51.64,48.10 48.00,50.20" fill="#3730a3"/>
-  <polyline points="44.36,43.90 48.00,46.00 51.64,43.90" fill="none" stroke="#ffffff" stroke-width="0.45" stroke-opacity="0.75" stroke-linejoin="round"/>
-  <polygon points="19.00,46.20 22.29,48.10 19.00,50.00 15.71,48.10" fill="#bae6fd"/>
-  <polygon points="15.71,48.10 19.00,50.00 19.00,53.80 15.71,51.90" fill="#38bdf8"/>
-  <polygon points="19.00,50.00 22.29,48.10 22.29,51.90 19.00,53.80" fill="#1e40af"/>
-  <polyline points="15.71,48.10 19.00,50.00 22.29,48.10" fill="none" stroke="#ffffff" stroke-width="0.45" stroke-opacity="0.75" stroke-linejoin="round"/>
-  <!-- Foreground luminous orbit arc wrapping cleanly in front of the core -->
-  <path d="M15.2 40.9 A19.2 7.6 -28 0 0 48.8 23.1" fill="none" stroke="#0c1a33" stroke-width="4.2" stroke-opacity="0.55" stroke-linecap="round"/>
-  <path d="M15.2 40.9 A19.2 7.6 -28 0 0 48.8 23.1" fill="none" stroke="url(#tc_ring)" stroke-width="2.6" stroke-linecap="round"/>
-  <circle cx="48.8" cy="23.1" r="3.6" fill="#38bdf8" fill-opacity="0.35"/>
-  <circle cx="48.8" cy="23.1" r="2.1" fill="#ffffff"/>
+<defs>
+  <radialGradient id="tectra_bg" cx="38%" cy="22%" r="86%">
+    <stop offset="0%" stop-color="#101624"/><stop offset="66%" stop-color="#090c13"/><stop offset="100%" stop-color="#040508"/>
+  </radialGradient>
+  <linearGradient id="tectra_bd" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#1e293b"/>
+  </linearGradient>
+  <linearGradient id="tectra_rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="38%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="tectra_gl" cx="50%" cy="46%" r="54%">
+    <stop offset="0%" stop-color="#2563eb" stop-opacity="0.24"/><stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="tectra_left"><rect x="0" y="0" width="32" height="64"/></clipPath>
+  <linearGradient id="tectra_f0" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#64748b"/><stop offset="100%" stop-color="#273549"/></linearGradient>
+  <linearGradient id="tectra_f1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+  <linearGradient id="tectra_f2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#0284c7"/></linearGradient>
+  <linearGradient id="tectra_f3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#080c15"/></linearGradient>
+  <linearGradient id="tectra_f4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c8ea6"/><stop offset="100%" stop-color="#334155"/></linearGradient>
+  <linearGradient id="tectra_f5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#172554"/></linearGradient>
+  <linearGradient id="tectra_wire" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="50%" stop-color="#7dd3fc"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+</defs>
+
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#tectra_bg)" stroke="url(#tectra_bd)" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="url(#tectra_gl)"/>
+  <rect x="2.1" y="2.1" width="59.8" height="59.8" rx="12.9" fill="none" stroke="url(#tectra_rim)" stroke-width="0.85"/>
+<g>
+  <!-- Left Solid Tessellated Crystal Half (Strictly Clipped at Meridian x=32, Zero Bleed) -->
+  <g clip-path="url(#tectra_left)">
+    <polygon points="32.00,9.50 12.51,20.75 21.48,25.93" fill="url(#tectra_f4)"/>
+    <polygon points="32.00,9.50 21.48,25.93 32.00,19.85" fill="url(#tectra_f5)"/>
+    <polygon points="32.00,19.85 21.48,25.93 32.00,32.00" fill="url(#tectra_f3)"/>
+    <polygon points="12.51,20.75 21.48,25.93 21.48,38.08" fill="url(#tectra_f2)"/>
+    <polygon points="12.51,20.75 21.48,38.08 12.51,43.25" fill="url(#tectra_f1)"/>
+    <polygon points="21.48,25.93 32.00,32.00 21.48,38.08" fill="url(#tectra_f0)"/>
+    <polygon points="32.00,32.00 32.00,44.15 21.48,38.08" fill="url(#tectra_f3)"/>
+    <polygon points="21.48,38.08 32.00,44.15 12.51,43.25" fill="url(#tectra_f5)"/>
+    <polygon points="12.51,43.25 32.00,44.15 32.00,54.50" fill="url(#tectra_f4)"/>
+    <!-- Crisp Unified Internal Facet Seams (Single Pass, No Double-Stroke) -->
+    <g fill="none" stroke="#060910" stroke-width="0.72" stroke-linejoin="round">
+      <polyline points="12.51,20.75 21.48,25.93 32.00,19.85"/>
+      <polyline points="32.00,9.50 21.48,25.93 21.48,38.08 32.00,44.15 12.51,43.25"/>
+      <polyline points="21.48,25.93 32.00,32.00 21.48,38.08 12.51,20.75"/>
+    </g>
+    <!-- Machined Specular Bevel Highlight on Top-Left Outer Facet Ridge -->
+    <polyline points="32.00,9.70 12.75,20.85 12.75,43.15" fill="none" stroke="#bae6fd" stroke-width="0.65" stroke-opacity="0.48" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Right Precision Wireframe Half (Deduplicated Chords + Single Continuous Outer Polyline) -->
+  <g fill="none" stroke="#38bdf8" stroke-width="0.68" stroke-opacity="0.74" stroke-linecap="round">
+    <line x1="32.00" y1="19.85" x2="51.49" y2="20.75"/>
+    <line x1="32.00" y1="19.85" x2="42.52" y2="25.93"/>
+    <line x1="51.49" y1="20.75" x2="42.52" y2="25.93"/>
+    <line x1="42.52" y1="25.93" x2="32.00" y2="32.00"/>
+    <line x1="42.52" y1="25.93" x2="42.52" y2="38.08"/>
+    <line x1="42.52" y1="25.93" x2="51.49" y2="43.25"/>
+    <line x1="32.00" y1="32.00" x2="42.52" y2="38.08"/>
+    <line x1="42.52" y1="38.08" x2="51.49" y2="43.25"/>
+    <line x1="42.52" y1="38.08" x2="32.00" y2="44.15"/>
+    <line x1="42.52" y1="38.08" x2="32.00" y2="54.50"/>
+  </g>
+  <!-- Single Continuous Perimeter Wireframe + Meridian Spine (Zero Corner Cap Artifacts) -->
+  <polyline points="32.00,9.50 51.49,20.75 51.49,43.25 32.00,54.50" fill="none" stroke="url(#tectra_wire)" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="32.00" y1="9.50" x2="32.00" y2="54.50" stroke="url(#tectra_wire)" stroke-width="1.05" stroke-linecap="round"/>
+  <!-- Crisp Exterior & Inner Wireframe Junction Nodes -->
+  <circle cx="42.52" cy="25.93" r="1.2" fill="#e0f2fe"/>
+  <circle cx="42.52" cy="38.08" r="1.2" fill="#e0f2fe"/>
+  <circle cx="51.49" cy="20.75" r="1.25" fill="#ffffff"/>
+  <circle cx="51.49" cy="43.25" r="1.25" fill="#ffffff"/>
+</g>
 </svg>

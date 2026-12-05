@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+  <radialGradient id="tcan_bg" cx="38%" cy="22%" r="86%">
+    <stop offset="0%" stop-color="#172342"/><stop offset="66%" stop-color="#090c13"/><stop offset="100%" stop-color="#080d1d"/>
+  </radialGradient>
+  <linearGradient id="tcan_bd" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#4338ca"/>
+  </linearGradient>
+  <linearGradient id="tcan_rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="38%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="tcan_gl" cx="50%" cy="46%" r="54%">
+    <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/><stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="tcan_irisClip"><circle cx="32" cy="32" r="19.5"/></clipPath>
+  <linearGradient id="tcan_b0" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.78"/><stop offset="100%" stop-color="#2e2a78" stop-opacity="0.96"/>
+  </linearGradient>
+  <linearGradient id="tcan_b1" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0%" stop-color="#3730a3" stop-opacity="0.96"/><stop offset="100%" stop-color="#818cf8" stop-opacity="0.78"/>
+  </linearGradient>
+  <linearGradient id="tcan_ring" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ffffff"/><stop offset="55%" stop-color="#c7d2fe"/><stop offset="100%" stop-color="#60a5fa"/>
+  </linearGradient>
+  <radialGradient id="tcan_lens" cx="38%" cy="34%" r="68%">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.42"/><stop offset="58%" stop-color="#1e1b4b" stop-opacity="0.96"/><stop offset="100%" stop-color="#060811"/>
+  </radialGradient>
+</defs>
+
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#tcan_bg)" stroke="url(#tcan_bd)" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="url(#tcan_gl)"/>
+  <rect x="2.1" y="2.1" width="59.8" height="59.8" rx="12.9" fill="none" stroke="url(#tcan_rim)" stroke-width="0.85"/>
+<g>
+  <!-- Mathematically Exact Non-Overlapping Clipped Tangential Shutter Blades -->
+  <g clip-path="url(#tcan_irisClip)">
+    <circle cx="32" cy="32" r="20" fill="#0c1226"/>
+    <polygon points="40.90,32.00 40.90,51.68 29.67,55.48 19.41,49.55 36.45,39.71" fill="url(#tcan_b0)"/>
+    <polygon points="36.45,39.71 19.41,49.55 10.50,41.72 10.51,29.87 27.55,39.71" fill="url(#tcan_b1)"/>
+    <polygon points="27.55,39.71 10.51,29.87 12.83,18.24 23.10,12.32 23.10,32.00" fill="url(#tcan_b0)"/>
+    <polygon points="23.10,32.00 23.10,12.32 34.33,8.52 44.59,14.45 27.55,24.29" fill="url(#tcan_b1)"/>
+    <polygon points="27.55,24.29 44.59,14.45 53.50,22.28 53.49,34.13 36.45,24.29" fill="url(#tcan_b0)"/>
+    <polygon points="36.45,24.29 53.49,34.13 51.17,45.76 40.90,51.68 40.90,32.00" fill="url(#tcan_b1)"/>
+    <line x1="40.90" y1="32.00" x2="40.90" y2="51.68" stroke="#070b16" stroke-width="1.45"/>
+    <line x1="40.90" y1="32.00" x2="40.90" y2="51.68" stroke="#e0e7ff" stroke-width="0.65" stroke-opacity="0.78"/>
+    <line x1="36.45" y1="39.71" x2="19.41" y2="49.55" stroke="#070b16" stroke-width="1.45"/>
+    <line x1="36.45" y1="39.71" x2="19.41" y2="49.55" stroke="#e0e7ff" stroke-width="0.65" stroke-opacity="0.78"/>
+    <line x1="27.55" y1="39.71" x2="10.51" y2="29.87" stroke="#070b16" stroke-width="1.45"/>
+    <line x1="27.55" y1="39.71" x2="10.51" y2="29.87" stroke="#e0e7ff" stroke-width="0.65" stroke-opacity="0.78"/>
+    <line x1="23.10" y1="32.00" x2="23.10" y2="12.32" stroke="#070b16" stroke-width="1.45"/>
+    <line x1="23.10" y1="32.00" x2="23.10" y2="12.32" stroke="#e0e7ff" stroke-width="0.65" stroke-opacity="0.78"/>
+    <line x1="27.55" y1="24.29" x2="44.59" y2="14.45" stroke="#070b16" stroke-width="1.45"/>
+    <line x1="27.55" y1="24.29" x2="44.59" y2="14.45" stroke="#e0e7ff" stroke-width="0.65" stroke-opacity="0.78"/>
+    <line x1="36.45" y1="24.29" x2="53.49" y2="34.13" stroke="#070b16" stroke-width="1.45"/>
+    <line x1="36.45" y1="24.29" x2="53.49" y2="34.13" stroke="#e0e7ff" stroke-width="0.65" stroke-opacity="0.78"/>
+  </g>
+  <!-- Machined Outer Lens Housing Ring -->
+  <circle cx="32" cy="32" r="19.8" fill="none" stroke="url(#tcan_ring)" stroke-width="1.75"/>
+  <!-- Multi-Coated Optical Bore & Rose-Pink Precision Ring (Clean Glint Separated From Pupil) -->
+  <circle cx="32" cy="32" r="8.8" fill="url(#tcan_lens)" stroke="#f472b6" stroke-width="1.75"/>
+  <circle cx="27.4" cy="27.4" r="1.25" fill="#7dd3fc" fill-opacity="0.82"/>
+  <circle cx="32" cy="32" r="3.3" fill="#ffffff"/>
+</g>
+</svg>

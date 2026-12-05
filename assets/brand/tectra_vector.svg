@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+  <radialGradient id="tvec_bg" cx="38%" cy="22%" r="86%">
+    <stop offset="0%" stop-color="#142038"/><stop offset="66%" stop-color="#090c13"/><stop offset="100%" stop-color="#070b15"/>
+  </radialGradient>
+  <linearGradient id="tvec_bd" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#1d4ed8"/>
+  </linearGradient>
+  <linearGradient id="tvec_rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="38%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="tvec_gl" cx="50%" cy="46%" r="54%">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tvec_nibL" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#dbeafe"/>
+  </linearGradient>
+  <linearGradient id="tvec_nibR" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#bfdbfe"/><stop offset="100%" stop-color="#60a5fa"/>
+  </linearGradient>
+  <linearGradient id="tvec_col" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#1d4ed8"/>
+  </linearGradient>
+</defs>
+
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#tvec_bg)" stroke="url(#tvec_bd)" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="url(#tvec_gl)"/>
+  <rect x="2.1" y="2.1" width="59.8" height="59.8" rx="12.9" fill="none" stroke="url(#tvec_rim)" stroke-width="0.85"/>
+<g>
+  <!-- Dashed Teal Bézier Arc & Handle Tangent Bar -->
+  <path d="M13.5 48.5 C17.5 20, 46.5 20, 50.5 48.5" fill="none" stroke="#14b8a6" stroke-width="1.75" stroke-dasharray="3 2.2" stroke-linecap="round"/>
+  <line x1="14.5" y1="18" x2="49.5" y2="18" stroke="#bfdbfe" stroke-width="1.35" stroke-linecap="round"/>
+
+  <!-- Precision Knockout Halo Behind Nib so Curve & Handle Bar Never Clash Visually -->
+  <polygon points="32,12.2 43.8,35.2 38.2,49.6 25.8,49.6 20.2,35.2" fill="#090f1d" stroke="#090f1d" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- Sculpted Split-Facet Metallic Pen Nib (Echoing F01's Precision Lighting!) -->
+  <polygon points="32,14 22,35 27,48 32,48" fill="url(#tvec_nibL)"/>
+  <polygon points="32,14 42,35 37,48 32,48" fill="url(#tvec_nibR)"/>
+  <rect x="26.4" y="46.4" width="11.2" height="3.2" rx="1.2" fill="url(#tvec_col)"/>
+  <line x1="32" y1="14.4" x2="32" y2="33.2" stroke="#1e3a8a" stroke-width="1.55" stroke-linecap="round"/>
+  <circle cx="32" cy="34.2" r="3.1" fill="#0b1324" stroke="#2563eb" stroke-width="1.35"/>
+  <circle cx="32" cy="34.2" r="1.25" fill="#7dd3fc"/>
+
+  <!-- Precision Teal Anchor Handle Nodes with White Specular Cores -->
+  <circle cx="14.5" cy="18" r="2.8" fill="#14b8a6" stroke="#070b15" stroke-width="0.9"/>
+  <circle cx="14.5" cy="18" r="1.05" fill="#ffffff"/>
+  <circle cx="49.5" cy="18" r="2.8" fill="#14b8a6" stroke="#070b15" stroke-width="0.9"/>
+  <circle cx="49.5" cy="18" r="1.05" fill="#ffffff"/>
+</g>
+</svg>
