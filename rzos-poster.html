@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rozsa OS (RZ/OS) — Workstation Overview</title>
+<style>
+  @page { size: 1180px 1640px; margin: 0; }
+  *, *::before, *::after {
+    box-sizing: border-box; margin: 0; padding: 0;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  html, body {
+    background: #04060b;
+    color: #f8fafc;
+    font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    display: flex; justify-content: center; padding: 28px;
+  }
+  @media print {
+    html, body {
+      width: 1180px;
+      height: 1640px;
+      padding: 24px 30px;
+      overflow: hidden;
+      align-items: center;
+      background: #04060b !important;
+    }
+    .poster { box-shadow: none !important; break-inside: avoid; page-break-inside: avoid; }
+  }
+  .poster {
+    position: relative;
+    width: 1120px;
+    background:
+      radial-gradient(circle at 16% 12%, rgba(20, 184, 166, 0.16), transparent 44%),
+      radial-gradient(circle at 86% 14%, rgba(56, 189, 248, 0.15), transparent 46%),
+      radial-gradient(circle at 52% 94%, rgba(245, 158, 11, 0.08), transparent 44%),
+      linear-gradient(180deg, #0b101b 0%, #070a11 55%, #05070c 100%);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-radius: 26px;
+    padding: 48px 52px 42px;
+    overflow: hidden;
+    box-shadow: 0 36px 100px rgba(0, 0, 0, 0.7);
+  }
+  /* Subtle architectural dot grid */
+  .poster::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(226, 232, 240, 0.09) 1px, transparent 1px);
+    background-size: 28px 28px;
+    mask-image: linear-gradient(180deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.12) 100%);
+    pointer-events: none;
+  }
+  .inner { position: relative; z-index: 2; }
+
+  /* Header */
+  .header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    margin-bottom: 32px;
+  }
+  .brand-left { display: flex; align-items: center; gap: 22px; }
+  .logo-box {
+    width: 82px; height: 82px; border-radius: 20px;
+    background: rgba(9, 13, 24, 0.9);
+    border: 1px solid rgba(226, 232, 240, 0.22);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 0 40px rgba(56, 189, 248, 0.16);
+  }
+  .logo-box img { width: 58px; height: 58px; object-fit: contain; }
+  .eyebrow {
+    font-size: 11px; font-weight: 700; letter-spacing: 2.8px;
+    text-transform: uppercase; color: #38bdf8; margin-bottom: 6px;
+  }
+  h1 {
+    font-size: 44px; font-weight: 800; letter-spacing: -0.8px;
+    line-height: 1.05; color: #ffffff;
+  }
+  .tagline {
+    font-size: 16.5px; color: #cbd5e1; margin-top: 8px; max-width: 580px; line-height: 1.45;
+  }
+  .badge-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+  .pill {
+    padding: 7px 14px; border-radius: 999px;
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0.7px;
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    background: rgba(15, 23, 42, 0.72); color: #e2e8f0;
+    white-space: nowrap;
+  }
+  .pill.teal { border-color: rgba(20, 184, 166, 0.55); color: #5eead4; background: rgba(20, 184, 166, 0.10); }
+  .pill.sky { border-color: rgba(56, 189, 248, 0.55); color: #7dd3fc; background: rgba(56, 189, 248, 0.10); }
+
+  /* 4 Core Pillars Grid */
+  .grid-4 {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px;
+    margin-bottom: 28px;
+  }
+  .card {
+    background: rgba(10, 15, 27, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 18px;
+    padding: 22px 24px;
+  }
+  .card-tag {
+    font-size: 10px; font-weight: 800; letter-spacing: 1.9px;
+    text-transform: uppercase; margin-bottom: 6px;
+  }
+  .card h2 { font-size: 19px; font-weight: 700; color: #f8fafc; margin-bottom: 10px; }
+  .card ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+  .card li {
+    font-size: 13.5px; line-height: 1.42; color: #cbd5e1;
+    padding-left: 16px; position: relative;
+  }
+  .card li::before {
+    content: "▪"; position: absolute; left: 0; top: 0;
+    color: var(--accent, #38bdf8); font-size: 12px;
+  }
+  .card li strong { color: #f8fafc; font-weight: 600; }
+
+  /* Rozsa Design Suite Showcase Band */
+  .suite-band {
+    background: rgba(12, 18, 34, 0.84);
+    border: 1px solid rgba(56, 189, 248, 0.24);
+    border-radius: 20px;
+    padding: 22px 26px;
+    margin-bottom: 26px;
+  }
+  .band-head {
+    display: flex; align-items: baseline; justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .band-head h3 { font-size: 15px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: #f8fafc; }
+  .band-head span { font-size: 12.5px; color: #94a3b8; }
+  .suite-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .app-tile {
+    background: rgba(7, 10, 19, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 14px;
+    padding: 14px 12px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .app-top { display: flex; align-items: center; gap: 10px; }
+  .app-top img { width: 32px; height: 32px; object-fit: contain; flex-shrink: 0; }
+  .app-name { font-size: 13.5px; font-weight: 700; color: #f8fafc; line-height: 1.15; }
+  .app-status {
+    display: inline-block; font-size: 9px; font-weight: 800; letter-spacing: 1px;
+    text-transform: uppercase; padding: 2px 6px; border-radius: 6px; margin-top: 3px;
+  }
+  .st-live { background: rgba(20, 184, 166, 0.18); color: #5eead4; }
+  .st-prev { background: rgba(245, 158, 11, 0.16); color: #fcd34d; }
+  .app-desc { font-size: 11.5px; line-height: 1.4; color: #94a3b8; }
+
+  /* Honest Reality Check Box (No-BS Promise Section) */
+  .honest-grid {
+    display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px;
+    margin-bottom: 26px;
+  }
+  .honest-box {
+    border-radius: 18px; padding: 20px 24px;
+    background: rgba(9, 13, 24, 0.84);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+  }
+  .honest-box.truth { border-color: rgba(245, 158, 11, 0.34); background: rgba(24, 17, 9, 0.45); }
+  .honest-box h3 { font-size: 14px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 10px; }
+  .hw-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .chip {
+    padding: 6px 11px; border-radius: 9px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    font-size: 12px; font-weight: 600; color: #e2e8f0;
+  }
+  .truth-list { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+  .truth-list li { font-size: 12.8px; line-height: 1.42; color: #e2e8f0; padding-left: 16px; position: relative; }
+  .truth-list li::before { content: "→"; position: absolute; left: 0; color: #f59e0b; font-weight: 700; }
+
+  /* Footer */
+  .footer {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-top: 18px;
+    border-top: 1px solid rgba(148, 163, 184, 0.16);
+    font-size: 12.5px; color: #94a3b8;
+  }
+  .footer strong { color: #f8fafc; }
+</style>
+</head>
+<body>
+<article class="poster">
+  <div class="inner">
+
+    <header class="header">
+      <div class="brand-left">
+        <div class="logo-box"><img src="./assets/brand/rzos_dark.svg" alt="Rozsa OS" /></div>
+        <div>
+          <div class="eyebrow">ROZSA DESIGN · CALM, UNIVERSAL DESKTOP OS</div>
+          <h1>Rozsa OS (RZ/OS)</h1>
+          <p class="tagline">A clean, effortless operating system built to stay out of your way — intuitive from minute one, with zero ads, zero subscriptions, and everything ready for everyday life, creative work, gaming, coding, and AI.</p>
+        </div>
+      </div>
+      <div class="badge-stack">
+        <span class="pill sky">CLEAN · INTUITIVE · ZERO ADS</span>
+        <span class="pill teal">ATOMIC UPDATES · 10s ROLLBACK</span>
+        <span class="pill">INSTALLABLE ISO · PORTABLE USB-C</span>
+      </div>
+    </header>
+
+    <section class="grid-4">
+      <div class="card" style="--accent:#14b8a6">
+        <div class="card-tag" style="color:#14b8a6">01 · EFFORTLESS &amp; FAMILIAR</div>
+        <h2>Clean, Calm &amp; Easy From Minute One</h2>
+        <ul>
+          <li><strong>No Terminal Required:</strong> Graphical App Store, 1-click System Updates, a single clear Control Panel, and a refined dark obsidian desktop with zero popups or bloat.</li>
+          <li><strong>Instantly Familiar Layout:</strong> Clean desktop icons, single-panel Start Menu (Home, Documents, Downloads, Recent Files &amp; Apps together), folder previews in Files, and everyday shortcuts (<strong>Win+Shift+S</strong>, <strong>Win+V</strong>, <strong>Ctrl+Shift+Esc</strong>).</li>
+          <li><strong>Stress-Free File Moving:</strong> 1-click drive access in My Computer, plus an optional <strong>Import &amp; Folder Tidier</strong> to bring files over and organize messy Downloads automatically.</li>
+        </ul>
+      </div>
+
+      <div class="card" style="--accent:#38bdf8">
+        <div class="card-tag" style="color:#38bdf8">02 · ONE OS FOR ALL HARDWARE</div>
+        <h2>Plug In. Boot. It Just Works.</h2>
+        <ul>
+          <li><strong>Universal Auto-Hardware:</strong> One download automatically runs <strong>AMD Radeon, Intel Arc/Iris, NVIDIA GTX 16 &amp; RTX 20/30/40/50 (Blackwell)</strong>, and VMs — no edition guessing.</li>
+          <li><strong>Full Connectivity:</strong> Wi-Fi, Bluetooth (AAC/LDAC/aptX), 1G–10G LAN, USB audio interfaces, webcams, and driverless printers work out of the box.</li>
+          <li><strong>Portable USB-C Mode:</strong> Flash onto a fast USB-C NVMe SSD to carry your full desktop, files, and workflows between any PC without touching the host drive.</li>
+        </ul>
+      </div>
+
+      <div class="card" style="--accent:#a78bfa">
+        <div class="card-tag" style="color:#a78bfa">03 · SMOOTH GAMING &amp; EVERYDAY APPS</div>
+        <h2>Fast, Fluid &amp; Ready to Play</h2>
+        <ul>
+          <li><strong>scx_lavd Responsiveness:</strong> Latency-aware scheduling keeps the desktop, audio, and frame pacing silky smooth even under heavy multitasking.</li>
+          <li><strong>PC Gaming Ready:</strong> <strong>Steam</strong> (Proton), <strong>Heroic</strong> (Epic/GOG), <strong>Lutris</strong>, <strong>ProtonUp-Qt</strong>, <strong>Gamescope</strong>, <strong>GameMode</strong>, <strong>MangoHud</strong>, VRR/HDR &amp; plug-and-play controllers.</li>
+          <li><strong>Free Everyday Software Built In:</strong> Firefox, LibreOffice (Word/Excel/PowerPoint compatible), VLC media player, GIMP, Blender, and Inkscape — zero subscriptions.</li>
+        </ul>
+      </div>
+
+      <div class="card" style="--accent:#f59e0b">
+        <div class="card-tag" style="color:#f59e0b">04 · DEVELOPER, AI &amp; UNBREAKABLE</div>
+        <h2>Built for Builders — Safe for Everyone</h2>
+        <ul>
+          <li><strong>Atomic &amp; Signed Updates:</strong> Updates install quietly in the background without interrupting your work — if anything ever feels off, roll back in 10 seconds at boot.</li>
+          <li><strong>Rozsa AI &amp; Dev Hub (On Demand):</strong> 1-click local private LLMs (<strong>Ollama + Open WebUI</strong> with RTX CUDA), plus click-to-install <strong>Antigravity, Claude Code, Codex, Gemini CLI</strong>, and dev IDEs.</li>
+          <li><strong>Developer Ready Under the Hood:</strong> <strong>Distrobox</strong>, Podman/Docker, GitHub CLI, Rust, Node, Python/<code>uv</code>, and Godot — zero clutter until you need them.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="suite-band">
+      <div class="band-head">
+        <h3>The Rozsa Design Ecosystem Inside RZ/OS</h3>
+        <span>Built transparently · Zero subscriptions</span>
+      </div>
+      <div class="suite-grid">
+        <div class="app-tile">
+          <div class="app-top">
+            <img src="./assets/brand/tectra_pdf.svg" alt="" />
+            <div>
+              <div class="app-name">Tectra Creative</div>
+              <span class="app-status st-live">Offline Live</span>
+            </div>
+          </div>
+          <p class="app-desc">Built-in offline PDF editor &amp; markup, Illustrator-style Vector, and Photoshop-style Canvas studio.</p>
+        </div>
+
+        <div class="app-tile">
+          <div class="app-top">
+            <img src="./assets/brand/tectra_view.svg" alt="" />
+            <div>
+              <div class="app-name">Tectra View</div>
+              <span class="app-status st-live">Offline Live</span>
+            </div>
+          </div>
+          <p class="app-desc">Instant photo gallery, 3D model viewer (bone posing + 360° video), PDF preview &amp; offline batch converter.</p>
+        </div>
+
+        <div class="app-tile">
+          <div class="app-top">
+            <img src="./assets/brand/vessel_icon.svg" alt="" />
+            <div>
+              <div class="app-name">Vessel</div>
+              <span class="app-status st-prev">In Rollout</span>
+            </div>
+          </div>
+          <p class="app-desc">Free life &amp; business organiser keeping daily routines, goals, projects, and notes calm in one hub.</p>
+        </div>
+
+        <div class="app-tile">
+          <div class="app-top">
+            <img src="./assets/brand/tectra_core.svg" alt="" />
+            <div>
+              <div class="app-name">Tectra Suite</div>
+              <span class="app-status st-prev">In Rollout</span>
+            </div>
+          </div>
+          <p class="app-desc">Unified engineering suite: Draft, Solid, Build, Fluid, Tune, CAM &amp; View — built by Rozsa Design.</p>
+        </div>
+
+        <div class="app-tile">
+          <div class="app-top">
+            <img src="./assets/brand/fernhold_icon_c4.png" alt="" />
+            <div>
+              <div class="app-name">Fernhold</div>
+              <span class="app-status st-prev">World Preview</span>
+            </div>
+          </div>
+          <p class="app-desc">Offline interactive showcase of artwork, biomes, creatures &amp; roadmap while the game is in development.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="honest-grid">
+      <div class="honest-box">
+        <h3 style="color:#5eead4">Out-of-the-Box Hardware Coverage</h3>
+        <p style="font-size:12.5px;color:#94a3b8;line-height:1.45">Powered by Fedora’s latest Linux 7.x mainline kernel, full linux-firmware, Mesa, PipeWire, and pre-signed nvidia-open modules.</p>
+        <div class="hw-chips">
+          <span class="chip">✓ Intel &amp; AMD CPUs (incl. X3D)</span>
+          <span class="chip">✓ NVIDIA GTX 16 – RTX 5090</span>
+          <span class="chip">✓ AMD Radeon &amp; Intel Arc</span>
+          <span class="chip">✓ Wi-Fi 6/6E/7 &amp; 1G–10G LAN</span>
+          <span class="chip">✓ Bluetooth Audio &amp; Controllers</span>
+          <span class="chip">✓ USB Audio &amp; Driverless Print</span>
+        </div>
+      </div>
+
+      <div class="honest-box truth">
+        <h3 style="color:#fcd34d">Good to Know</h3>
+        <ul class="truth-list">
+          <li><strong>Kernel Anti-Cheat Games:</strong> A small handful of Windows-only anti-cheat multiplayer titles (Valorant, Fortnite, Call of Duty, LoL) do not support Linux; most of Steam runs smoothly via Proton.</li>
+          <li><strong>Proprietary Suites:</strong> Adobe Creative Cloud &amp; SolidWorks require Windows — use built-in Tectra Creative, GIMP/Blender, or try RZ/OS risk-free on USB-C first.</li>
+          <li><strong>Legacy GPUs (Pre-2018 NVIDIA):</strong> NVIDIA’s modern open driver supports GTX 16 &amp; RTX 20–50+; older GTX 900/10-series cards use standard display fallback.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div><strong>Rozsa OS (RZ/OS)</strong> · Built on Fedora Atomic &amp; KDE Plasma 6 · Cryptographically Signed OTA Updates</div>
+      <div><strong>Try Risk-Free:</strong> Boot on USB-C NVMe or VirtualBox — zero changes to your existing OS</div>
+    </footer>
+
+  </div>
+</article>
+</body>
+</html>
