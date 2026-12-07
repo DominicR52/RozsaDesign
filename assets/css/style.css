@@ -1,7 +1,7 @@
 /* ==========================================================================
    ROZSA DESIGN — Unified Multi-Page Studio & Product Ecosystem Stylesheet
    Calm obsidian architectural surfaces, subtle ambient glows, crisp vector marks,
-   and smooth spring-eased motion across Home, Vessel, Tectra, Fernhold, Studio Tech & RZ/OS.
+   and smooth spring-eased motion across Home, Vesaspace, Vralis, Fernhold, Studio Tech & RZ/OS.
    ========================================================================== */
 :root {
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -33,11 +33,11 @@
 }
 
 /* Page Accent Themes */
-body[data-page="vessel"] {
+body[data-page="vessel"], body[data-page="vesaspace"] {
   --accent: #2dd4bf; --accent-rgb: 20, 184, 166;
   --glow-a: rgba(20, 133, 122, 0.22); --glow-b: rgba(56, 189, 248, 0.12);
 }
-body[data-page="tectra"] {
+body[data-page="tectra"], body[data-page="vralis"] {
   --accent: #38bdf8; --accent-rgb: 56, 189, 248;
   --glow-a: rgba(37, 99, 235, 0.22); --glow-b: rgba(56, 189, 248, 0.14);
 }
@@ -266,7 +266,7 @@ h3 { font-size: 1.08rem; font-weight: 700; color: #ffffff; margin-bottom: 0.45re
 }
 .flow-arr span { font-size: 0.62rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); font-weight: 700; }
 
-/* ===================== INTERACTIVE TECTRA MODULE EXPLORER ===================== */
+/* ===================== INTERACTIVE VRALIS MODULE EXPLORER ===================== */
 .mod-tabs {
   display: grid; grid-template-columns: repeat(8, 1fr); gap: 0.55rem; margin: 1.6rem 0 1.25rem;
 }

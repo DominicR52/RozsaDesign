@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mkw_bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4f5f7"/>
+    </linearGradient>
+    <linearGradient id="mkw_bd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="mkw_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#mkw_bg)" stroke="url(#mkw_bd)" stroke-width="1.6"/>
+  <rect x="2.1" y="2.1" width="59.8" height="59.8" rx="12.9" fill="none" stroke="url(#mkw_rim)" stroke-width="0.85"/>
+  <defs>
+    <linearGradient id="mkw_em" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+    <linearGradient id="mkw_fl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+  </defs>
+  <!-- Exact original 6 bold segmented hexagonal corner brackets -->
+  <polyline points="25.1,12.5 32.0,8.5 38.9,12.5" fill="none" stroke="#09090b" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polyline points="45.4,16.3 52.4,20.2 52.4,28.2" fill="none" stroke="url(#mkw_em)" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polyline points="52.4,35.8 52.4,43.8 45.4,47.7" fill="none" stroke="#09090b" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polyline points="38.9,51.5 32.0,55.5 25.1,51.5" fill="none" stroke="#09090b" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polyline points="18.6,47.7 11.6,43.8 11.6,35.8" fill="none" stroke="#09090b" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polyline points="11.6,28.2 11.6,20.2 18.6,16.3" fill="none" stroke="#09090b" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Exact original inner crucible hexagon -->
+  <polygon points="32,16 46,24 46,40 32,48 18,40 18,24" fill="none" stroke="#52525b" stroke-width="2.1" stroke-linejoin="miter"/>
+  <!-- Exact original sharp angular forged geometric flame (subtle two-facet bevel, zero rounded teardrop!) -->
+  <polygon points="32,20 32,41 29,41 25,33" fill="#f97316"/>
+  <polygon points="32,20 39,33 35,41 32,41" fill="url(#mkw_fl)"/>
+  <polygon points="32,30 32,40 29,37" fill="#fde047"/>
+  <polygon points="32,30 35,37 32,40" fill="#f59e0b"/>
+</svg>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="tcam_bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#112540"/>
+      <stop offset="100%" stop-color="#081324"/>
+    </linearGradient>
+    <linearGradient id="tcam_bd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="tcam_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="38%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="tcam_gl" cx="50%" cy="54%" r="54%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#tcam_bg)" stroke="url(#tcam_bd)" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="url(#tcam_gl)"/>
+  <rect x="2.2" y="2.2" width="59.6" height="59.6" rx="12.8" fill="none" stroke="url(#tcam_rim)" stroke-width="0.9"/>
+  <defs>
+    <linearGradient id="cm_steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="52%" stop-color="#ffffff"/>
+      <stop offset="76%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0f2144"/>
+    </linearGradient>
+    <linearGradient id="cm_collet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f1f44"/>
+      <stop offset="40%" stop-color="#38bdf8"/>
+      <stop offset="58%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="cm_front" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="48%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="cm_pocket" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <radialGradient id="cm_spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Machined billet back depth projection -->
+  <path d="M 14 27 L 23 27 L 23 33 L 31 33 C 34 33, 35.5 40.5, 42.5 40.5 C 48.5 40.5, 50 35, 53 35 L 55 35 L 55 50 L 14 50 Z" fill="#132952"/>
+  <!-- Top stepped milled lands (clean 45° isometric bevel) -->
+  <polygon points="9,31 14,27 23,27 18,31" fill="#ffffff"/>
+  <polygon points="18,37 23,33 31,33 26,37" fill="#bae6fd"/>
+  <!-- Smooth ball-nose milled concave pocket wall -->
+  <path d="M 26,37 L 31,33 C 34,33 35.5,40.5 42.5,40.5 C 48.5,40.5 50,35 53,35 L 55,35 L 50,39 L 48,39 C 45,39 43.5,44.5 37.5,44.5 C 30.5,44.5 29,37 26,37 Z" fill="url(#cm_pocket)"/>
+  <!-- Right machined end wall -->
+  <polygon points="50,39 55,35 55,50 50,54" fill="#102247"/>
+  <!-- Front cross-section face of CNC billet -->
+  <path d="M 9,31 H 18 V 37 H 26 C 29,37 30.5,44.5 37.5,44.5 C 43.5,44.5 45,39 48,39 H 50 V 54 H 9 Z" fill="url(#cm_front)" stroke="#e0f2fe" stroke-width="0.75" stroke-linejoin="round"/>
+  <!-- Subtle cyan CNC toolpath contour trace -->
+  <path d="M 12,29 H 21 V 35 H 29 C 32,35 33.5,42.2 40.0,42.2 C 45.5,42.2 47,37 51,37" fill="none" stroke="#67e8f9" stroke-width="0.95" stroke-dasharray="2.0 1.6" stroke-opacity="0.88" stroke-linecap="round"/>
+  <!-- Focused machining contact glow where cutter engages pocket -->
+  <circle cx="38.0" cy="40.8" r="5.6" fill="url(#cm_spark)"/>
+  <!-- Precision cylindrical CNC spindle & tapered ER collet chuck (x=38) -->
+  <!-- Upper spindle nose -->
+  <path d="M 31.2,9.2 H 44.8 C 45.5,9.2 46,9.8 46,10.5 V 17.8 C 46,18.5 45.4,19 44.8,19 H 31.2 C 30.6,19 30,18.5 30,17.8 V 10.5 C 30,9.8 30.5,9.2 31.2,9.2 Z" fill="url(#cm_steel)" stroke="#bae6fd" stroke-width="0.6"/>
+  <!-- Machined gripping collar ring -->
+  <rect x="28.6" y="12.2" width="18.8" height="3.8" rx="1.1" fill="#163261" stroke="#7dd3fc" stroke-width="0.8"/>
+  <line x1="32.2" y1="12.4" x2="32.2" y2="15.8" stroke="#38bdf8" stroke-width="0.75"/>
+  <line x1="43.8" y1="12.4" x2="43.8" y2="15.8" stroke="#38bdf8" stroke-width="0.75"/>
+  <!-- Tapered collet nut -->
+  <polygon points="32.4,19 43.6,19 41.4,25.2 34.6,25.2" fill="url(#cm_collet)" stroke="#bae6fd" stroke-width="0.55" stroke-linejoin="round"/>
+  <!-- Precision shank -->
+  <rect x="35.6" y="25.2" width="4.8" height="3.6" fill="url(#cm_steel)"/>
+  <!-- Helical fluted carbide ball-nose endmill -->
+  <path d="M 35.4,28.8 H 40.6 V 38.2 A 2.6,2.6 0 0 1 35.4,38.2 Z" fill="url(#cm_steel)" stroke="#e0f2fe" stroke-width="0.45"/>
+  <!-- Crisp helical cutting flutes -->
+  <path d="M 35.6,31.2 L 40.4,29.6 M 35.6,34.4 L 40.4,32.6 M 35.6,37.6 L 40.4,35.8" stroke="#0c2042" stroke-width="1.15" stroke-linecap="round"/>
+  <!-- Crisp cutting tip highlight -->
+  <circle cx="38.0" cy="40.6" r="1.45" fill="#ffffff"/>
+</svg>
